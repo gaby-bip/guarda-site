@@ -55,3 +55,7 @@ Para criar uma nova regra, estenda `Verificador` e inclua a classe em `verificad
 - A nota é didática, não um padrão de mercado. Nota 100 não significa que o site é seguro.
 
 Use em sites seus ou que você tenha autorização para analisar.
+
+## Licença
+
+Distribuído sob a licença [MIT](LICENSE).
